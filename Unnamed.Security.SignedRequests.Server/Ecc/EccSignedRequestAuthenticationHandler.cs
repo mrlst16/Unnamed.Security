@@ -9,9 +9,9 @@ using Microsoft.AspNetCore.Http.Features;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Options;
 
-namespace Unnamed.Security.SignedRequests.AspNetCore;
+namespace Unnamed.Security.SignedRequests.Server.Ecc;
 
-/// <summary>The EccSignedRequest scheme: checks the signature <see cref="EccRequestSigningHandler"/> makes.</summary>
+/// <summary>The EccSignedRequest scheme: checks the signature EccRequestSigningHandler makes.</summary>
 public sealed partial class EccSignedRequestAuthenticationHandler(
     IOptionsMonitor<EccSignedRequestAuthenticationOptions> options,
     ILoggerFactory logger,

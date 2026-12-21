@@ -1,7 +1,7 @@
 using System.Security.Cryptography;
 using System.Text;
 
-namespace Unnamed.Security.SignedRequests;
+namespace Unnamed.Security.SignedRequests.Client.Ecc;
 
 /// <summary>Signs every outgoing request with an ECDSA P-256 private key, which never leaves the client.</summary>
 public sealed class EccRequestSigningHandler(string keyId, ECDsa privateKey, TimeProvider timeProvider) : DelegatingHandler

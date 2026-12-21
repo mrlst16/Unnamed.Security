@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Authentication;
 
-namespace Unnamed.Security.SignedRequests.AspNetCore;
+namespace Unnamed.Security.SignedRequests.Server.Ecc;
 
 public sealed class EccSignedRequestAuthenticationOptions : AuthenticationSchemeOptions
 {

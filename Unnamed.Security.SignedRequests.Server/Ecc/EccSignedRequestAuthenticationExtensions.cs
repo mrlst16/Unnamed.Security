@@ -2,7 +2,7 @@ using Microsoft.AspNetCore.Authentication;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 
-namespace Unnamed.Security.SignedRequests.AspNetCore;
+namespace Unnamed.Security.SignedRequests.Server.Ecc;
 
 public static class EccSignedRequestAuthenticationExtensions
 {

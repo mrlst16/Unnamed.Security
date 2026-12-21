@@ -1,7 +1,7 @@
 namespace Unnamed.Security.SignedRequests;
 
 /// <summary>The text both sides sign: method, authority, path, query and body digest (RFC 9421, section 2.5).</summary>
-internal static class CanonicalString
+public static class CanonicalString
 {
     public static string Create(string method, string authority, string path, string query, string digest, string parameters) =>
         $"\"@method\": {method}\n" +

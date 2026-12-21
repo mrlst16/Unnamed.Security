@@ -1,4 +1,4 @@
-namespace Unnamed.Security.SignedRequests.AspNetCore;
+namespace Unnamed.Security.SignedRequests.Server;
 
 /// <summary>Finds a client's key by its key id. Each scheme has its own implementation.</summary>
 public interface IKeyStore

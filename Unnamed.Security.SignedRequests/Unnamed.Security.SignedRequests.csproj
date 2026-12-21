@@ -1,5 +1,2 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <ItemGroup>
-    <InternalsVisibleTo Include="Unnamed.Security.SignedRequests.AspNetCore" />
-  </ItemGroup>
 </Project>
