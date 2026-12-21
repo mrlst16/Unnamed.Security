@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Unnamed.Security.SignedRequests.AspNetCore/Unnamed.Security.SignedRequests.AspNetCore.csproj" />
+  <Project Path="Unnamed.Security.SignedRequests/Unnamed.Security.SignedRequests.csproj" />
+</Solution>
